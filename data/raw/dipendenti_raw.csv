@@ -1,0 +1,72 @@
+nome,cognome,email,data_assunzione,stipendio,reparto
+DAVIDE,giordano,davide.giordano2@azienda.it,2016-07-20,"2.500,00 €",Meccanica
+Paolo,Esposito,paolo.esposito2@azienda.it,2016-05-04,1850.00,Logistica
+Giulia, Ferrara ,giulia.ferrara@azienda.it,07-06-2026,€ 1.850,AMMINISTRAZIONE
+SERENA,Costa,serena.costa@azienda.it,2023/06/06,"3.300,00 €",Risorse Umane
+elena,LEONE,ELENA.LEONE@AZIENDA.IT,,,Logistica
+chiara, Rossi ,chiara.rossi@azienda.it,02/09/2019,,risorse umane
+Valentina,Bianchi,valentina.bianchi@azienda.it,24-06-2022,"2.450,00 €",Commerciale
+CLAUDIO, Marino ,claudio.marino@azienda.it,20-02-2019,2050.00,Commerciale
+ Daniele ,Gallo,daniele.gallo@azienda.it,,,Commerciale
+Martina,Martini,martina.martini@azienda.it,29-01-2016,€ 2.950,Amministrazione
+Silvia,Rizzo,silvia.rizzo@azienda.it,25-03-2022,"2.000,00 €",Logistica
+Elena,Costa,,2024-08-31,2800.00,Informatica
+Simone,Leone,simone.leone@azienda.it,,"2.600,00 €",informatica
+Chiara, Galli ,chiara.galli@azienda.it,2015/03/04,1800,Logistica
+Claudio,conti,claudio.conti@azienda.it,2016-12-24,2550.00,Informatica
+ Gabriele ,Galli,gabriele.galli@azienda.it,2020-01-23,2700,Commerciale
+ Fabio ,Santoro,fabio.santoro@azienda.it,2017/04/16,"1.900,00 €",Logistica
+Luca,fontana,luca.fontana@azienda.it,2016/05/24,"4.450,00 €",Informatica
+ Paolo ,esposito,paolo.esposito@azienda.it,07/02/2024,2550,Amministrazione
+Emanuele,lombardi,emanuele.lombardi@azienda.it,2019/07/03,"2.500,00 €",Risorse Umane
+Alessandro,Giordano,alessandro.giordano@azienda.it,02-03-2025,"2.500,00 €",Commerciale
+GIULIA,Moretti,giulia.moretti@azienda.it,08/04/2023,2250,Ricerca
+stefano, Mancini ,stefano.mancini@azienda.it,2017/11/07,2600.00,Commerciale
+davide, Fontana ,davide.fontana@azienda.it,01-07-2021,"2.450,00 €",MECCANICA
+Martina,Giordano,martina.giordano@azienda.it,2019/02/21,2000,Amministrazione
+ Claudio ,leone,claudio.leone@azienda.it,24-09-2021,"5.100,00 €",Informatica
+Daniele,rizzo,daniele.rizzo@azienda.it,2015/07/21,€ 3.500,commerciale
+Marta,Fontana,marta.fontana@azienda.it,2019-03-05,"2.550,00 €",Logistica
+Claudio, Ferrara ,claudio.ferrara@azienda.it,2025/10/26,3050.00,Informatica
+Sara, Mariani ,sara.mariani@azienda.it,2024/08/15,"2.450,00 €",Meccanica
+STEFANO,GENTILE,stefano.gentile@azienda.it,2026/07/04,4800.00,Informatica
+Paolo,Rizzo,PAOLO.RIZZO@AZIENDA.IT,23-03-2023,2050.00,Logistica
+ Francesca ,FONTANA,,24-02-2022,3200,Amministrazione
+ Chiara ,greco,chiara.greco@azienda.it,20/09/2019,"1.500,00 €",Logistica
+ Paolo ,Rossi,paolo.rossi@azienda.it,16-01-2017,€ 1.800,Meccanica
+Serena,Colombo,serena.colombo@azienda.it,05/11/2023,2600,commerciale
+FABIO,Conti,fabio.conti@azienda.it,2017-02-15,"1.900,00 €",Meccanica
+Silvia, Santoro ,silvia.santoro@azienda.it,23/04/2021,€ 1.600,Logistica
+Chiara,Moretti,chiara.moretti@azienda.it,28-09-2023,"3.150,00 €",Amministrazione
+Gabriele,Barbieri,gabriele.barbieri@azienda.it,2026/08/17,"3.250,00 €",Commerciale
+federica,FONTANA,federica.fontana@azienda.it,07-07-2019,2250.00,Amministrazione
+Andrea,costa,andrea.costa@azienda.it,2022-10-22,"2.500,00 €",commerciale
+ Claudio ,leone,CLAUDIO.LEONE@AZIENDA.IT,24-09-2021,"5.100,00 €",Informatica
+Serena,Colombo,SERENA.COLOMBO@AZIENDA.IT,05/11/2023,2600,commerciale
+ Chiara ,Mariani,,2023-07-10,2250.00,Amministrazione
+alessandro,martini,alessandro.martini@azienda.it,2020/05/10,1550.00,Logistica
+Elisa,GALLO,elisa.gallo@azienda.it,2018/10/27,"3.500,00 €",Informatica
+ Martina ,ferrara,martina.ferrara@azienda.it,07/03/2022,3000,Informatica
+Claudio, Ricci ,claudio.ricci@azienda.it,2023/10/14,2200.00,Amministrazione
+Giulia,Fontana,giulia.fontana@azienda.it,01-05-2026,4700.00,Informatica
+elena,LEONE,elena.leone@azienda.it,,,Logistica
+Marta, Galli ,marta.galli@azienda.it,2023/01/01,2100,Qualità
+STEFANO, Mancini ,stefano.mancini2@azienda.it,2025-07-12,1900.00,Logistica
+Chiara,Moretti,CHIARA.MORETTI@AZIENDA.IT,28-09-2023,"3.150,00 €",Amministrazione
+Laura,mancini,laura.mancini@azienda.it,2025/06/23,,Informatica
+Federica,Greco,federica.greco@azienda.it,2017/11/15,2000.00,Logistica
+Silvia,Rizzo,silvia.rizzo2@azienda.it,2026/07/27,3000.00,Commerciale
+laura,Rinaldi,laura.rinaldi@azienda.it,03/06/2024,2500,Logistica
+Serena,ROSSI,serena.rossi@azienda.it,2023-07-31,€ 1.800,Amministrazione
+fabio,Conti,fabio.conti2@azienda.it,10/12/2022,"1.900,00 €",Logistica
+Paolo,Rizzo,paolo.rizzo@azienda.it,23-03-2023,2050.00,Logistica
+ Andrea ,Caruso,andrea.caruso@azienda.it,2019-11-22,"2.450,00 €",Meccanica
+EMANUELE, Bruno ,emanuele.bruno@azienda.it,2022/05/02,2000,Commerciale
+ Sara ,Barbieri,sara.barbieri@azienda.it,2023/12/28,"3.300,00 €",Risorse Umane
+Luca,barbieri,luca.barbieri@azienda.it,13/07/2023,2150,Logistica
+daniele,Costa,daniele.costa@azienda.it,2020/08/29,2150,Logistica
+ Gabriele , Greco ,gabriele.greco@azienda.it,11-02-2024,3400,Risorse Umane
+GIULIA,greco,giulia.greco@azienda.it,15/03/2023,,Informatica
+Davide,giordano,davide.giordano@azienda.it,2023-02-25,1750,Logistica
+MARTINA,Ricci,martina.ricci@azienda.it,2024/08/27,"1.650,00 €",Logistica
+Ilaria,GALLO,ilaria.gallo@azienda.it,,3800.00,Commerciale
