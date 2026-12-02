@@ -7,3 +7,5 @@ data/processed/
 .idea/
 .vscode/
 *.log
+
+.ipynb_checkpoints/
